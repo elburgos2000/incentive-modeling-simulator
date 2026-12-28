@@ -1,0 +1,16 @@
+CE,Comisionantes,Promedio,Valor desempeño
+,,,Tracker,,,,,166,89,336825.44943820225,29977465
+,,,,,,,,,,,
+,,,CLIENTE,LOB,SUBLOB,ANTIGÜEDAD,PERIODO,CE,Comisionantes,Promedio,Valor desempeño
+,,True,Kestrel Telecom,MASS_NLM,UNIT_A Peru,Nuevos,2026-09-01,1,0,0,0
+,,True,Kestrel Telecom,MASS_NLM, Logistica,Todas,2026-09-01,1,0,0,0
+,,True,Kestrel Telecom,MASS_NLM, Factura,Todas,2026-09-01,28,8,862092.5,6896740
+,,True,Kestrel Telecom,MASS_NLM,MASS UNIT_A Nuevos,Nuevos,2026-09-01,42,42,227517.73809523811,9555745
+,,True,Kestrel Telecom,MASS_NLM,MASS UNIT_A Antiguos,Antiguos,2026-09-01,46,18,33615.277777777781,605075
+,,True,Kestrel Telecom,MASS_NLM,Soho,Todas,2026-09-01,39,16,605058.125,9680930
+,,True,Kestrel Telecom,MASS_NLM,Easy,Todas,2026-09-01,3,3,651166.66666666663,1953500
+,,True,Kestrel Telecom,MASS_NLM,BO Easy,Todas,2026-09-01,2,2,642737.5,1285475
+,,True,Kestrel Telecom,MASS_NLM,Neo Front,Todas,2026-09-01,1,0,0,0
+,,True,Kestrel Telecom,MASS_NLM,Neo Easy,Todas,2026-09-01,1,0,0,0
+,,True,Kestrel Telecom,MASS_NLM,Neo Factura,Todas,2026-09-01,1,0,0,0
+,,True,Kestrel Telecom,MASS_NLM,Neo Soho,Todas,2026-09-01,1,0,0,0
